@@ -8,5 +8,10 @@
 5. Choose AWS as a Cloud Provider
 6. Check your E-mail and Login
 
+# Try Spark on Databricks
+1. Download Worldcities.csv [here](https://simplemaps.com/data/world-cities)
+2. Import it to Databricks
+3. Catalog > Create table > Upload
+4. Get back to the notebook
+5. Let's show what's inside
 
-# 
