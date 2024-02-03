@@ -4,6 +4,7 @@
 3. Click Continue
 4. Click "Get Started with Community Edition"
 <img width="500" alt="image" src="https://github.com/ayyoubmaul/pyspark/assets/74217351/f81a7cf2-529a-4aad-aadf-236d4f16215f">
+
 5. Choose AWS as a Cloud Provider
 6. Check your E-mail and Login
 
